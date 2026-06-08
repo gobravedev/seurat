@@ -22,11 +22,11 @@
     "relation_type": "tools",
     "install_key": null,
     "component_id": null,
-    "container_id": "09a935c4-f4f5-4770-a72e-32d3780371d5",
+    "container_id": "e7083d4d-53ec-4de6-a2f2-debd2021ae43",
     "parent_component_id": null,
     "input_component_ids": null,
     "output_component_ids": null,
     "order_index": 26,
-    "version": "v0.0.1",
+    "version": "v0.0.2",
     "update_info": null
 }

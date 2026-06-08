@@ -7,7 +7,7 @@
         "description": null,
         "component_ids": null,
         "img": null,
-        "container_id": "e7083d4d-53ec-4de6-a2f2-debd2021ae43",
+        "container_id": "4815ed58-4949-41f9-a845-c3795eef192f",
         "tools_container_id": null,
         "prompt": null,
         "io_schema": "{\r\n  \"inputs\": [\r\n    {\r\n      \"name\": \"deg\",\r\n      \"label\":\"Input\",\r\n      \"type\": \"BaseTextArea\",\r\n      \"required\": true\r\n    }\r\n  ],\r\n  \"outputs\":[\r\n    {\r\n      \"name\":\"gene_id_mapping\",\r\n      \"type\": \"file\",\r\n      \"pattern\": \"gene_id_mapping.tsv\",\r\n      \"required\": false\r\n    },{\r\n      \"name\": \"kegg_enrichment\",\r\n      \"type\": \"file\",\r\n      \"pattern\": \"kegg_enrichment.tsv\",\r\n      \"required\": true\r\n    },\r\n    {\r\n      \"name\": \"kegg_enrich_rds\",\r\n      \"type\": \"file\",\r\n      \"pattern\": \"kegg_enrich.rds\",\r\n      \"required\": true\r\n    }\r\n  ],\r\n  \"params\": [],\r\n  \"resources\": {\r\n    \"cpu\": 4,\r\n    \"memory\": \"6GB\",\r\n    \"docker\": \"quay.io/biocontainers/trim-galore:0.6.7\"\r\n  },\r\n  \"ui\": {\r\n    \"icon\": \"scissors\",\r\n    \"color\": \"magenta\"\r\n  }\r\n}",
